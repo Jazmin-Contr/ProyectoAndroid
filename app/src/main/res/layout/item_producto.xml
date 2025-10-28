@@ -76,7 +76,7 @@
                 android:background="@android:color/transparent"
                 android:src="@drawable/outline_box_edit_24"
                 android:contentDescription="Editar producto"
-                android:tint="#1976D2"/>
+                app:tint="#1976D2"/>
 
             <ImageButton
                 android:id="@+id/btnEliminar"
@@ -85,7 +85,7 @@
                 android:background="@android:color/transparent"
                 android:src="@drawable/outline_auto_delete_24"
                 android:contentDescription="Eliminar producto"
-                android:tint="#E53935"
+                app:tint="#E53935"
                 android:layout_marginTop="4dp"/>
         </LinearLayout>
 
